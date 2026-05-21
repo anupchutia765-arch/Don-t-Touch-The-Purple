@@ -1,0 +1,57 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Don't Touch The Purple!</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Exo+2:wght@400;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<h1>Don't Touch The <span>Purple!</span></h1>
+<p class="tagline">React fast &mdash; but not too fast</p>
+
+<div class="hud">
+  <div class="hud-card">
+    <div class="label">Score</div>
+    <div class="value" id="score-val">0</div>
+  </div>
+  <div class="hud-card">
+    <div class="label">Time</div>
+    <div class="value" id="timer-val">45</div>
+  </div>
+  <div class="hud-card">
+    <div class="label">Combo</div>
+    <div class="value" id="combo-val">x1</div>
+  </div>
+</div>
+
+<div class="timer-bar-wrap">
+  <div id="timer-bar"></div>
+</div>
+
+<div class="board" id="board">
+  <div class="speed-badge" id="speed-badge">Normal</div>
+
+  <div class="overlay" id="overlay">
+    <h2>Don't Touch<br>The Purple!</h2>
+    <p style="font-size:0.8rem; color: var(--muted); text-align:center; max-width:200px; line-height:1.6;">
+      Click <span style="color:var(--green);font-weight:600">GREEN</span> tiles for points.<br>
+      Avoid <span style="color:var(--purple);font-weight:600">PURPLE</span> at all costs!
+    </p>
+    <button class="btn btn-primary" id="start-btn" onclick="startGame()">Start Game</button>
+  </div>
+</div>
+
+<div class="legend">
+  <div class="legend-item"><div class="legend-dot green"></div> +10 pts (click fast!)</div>
+  <div class="legend-item"><div class="legend-dot purple"></div> -20 pts (avoid!)</div>
+  <div class="legend-item"><div class="legend-dot grey"></div> Miss = break combo</div>
+</div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
